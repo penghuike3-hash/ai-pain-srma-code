@@ -1,0 +1,180 @@
+R version: R version 4.6.1 (2026-06-24 ucrt) 
+metafor version: 5.2.1 
+
+== (1) T3 meta-analysis, AUROC against standardised noxious stimulation (k = 5) ==
+
+Random-Effects Model (k = 5; tau^2 estimator: REML)
+
+tau^2 (estimated amount of total heterogeneity): 1.4141 (SE = 1.0834)
+tau (square root of estimated tau^2 value):      1.1892
+I^2 (total heterogeneity / total variability):   95.38%
+H^2 (total variability / sampling variability):  21.63
+
+Test for Heterogeneity:
+Q(df = 4) = 70.8726, p-val < .0001
+
+Model Results:
+
+estimate      se    tval  df    pval   ci.lb   ci.ub    
+  1.6504  0.5524  2.9875   4  0.0404  0.1166  3.1842  * 
+
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Prediction interval, metafor default (t, k - 1 df): 0.1202-0.9950
+                                                                                         analysis
+                                                         Primary synthesis (REML + Knapp-Hartung)
+                                                          Comparison: DerSimonian-Laird (z-based)
+                                                         Sensitivity (d): rule-28D member removed
+                                                 Sensitivity (f): cluster-naive intervals removed
+                                Sensitivity (i2): fewer than 30 independent test patients removed
+                      Selection by cohort: Bergeron 2022 (AUROC 0.93) in place of Renaud-Roy 2019
+                            Norbeck 2025 added (AUROC 0.91; value differs between text and table)
+                                                             Post-stimulus value for every cohort
+ qNOX cohort: tetanic stimulation before sufentanil (tetanic 1) v non-noxious period (AUROC 0.54)
+                               qNOX cohort: tracheal intubation v non-noxious period (AUROC 0.65)
+                                     qNOX cohort: skin incision v non-noxious period (AUROC 0.67)
+ k  AUROC ci_low ci_high    pi_low pi_high tau2_logit I2_pct     Q Q_df
+ 5 0.8389 0.5291  0.9602 7.430e-02  0.9971     1.4141  95.38 70.87    4
+ 5 0.8372 0.6576  0.9323 3.362e-01  0.9812     1.1460  94.36 70.87    4
+ 4 0.8855 0.6201  0.9734 7.789e-02  0.9986     0.8633  89.75 39.28    3
+ 3 0.7281 0.1577  0.9745 6.015e-07  1.0000     1.0693  95.96 31.98    2
+ 4 0.8216 0.3370  0.9766 7.077e-03  0.9997     1.7824  96.54 54.15    3
+ 5 0.8450 0.5203  0.9648 6.404e-02  0.9977     1.5542  95.05 60.07    4
+ 6 0.8523 0.6360  0.9501 1.749e-01  0.9937     1.2003  94.25 85.31    5
+ 5 0.8014 0.5304  0.9351 1.114e-01  0.9924     0.9796  94.64 64.15    4
+ 5 0.8408 0.5407  0.9595 8.206e-02  0.9968     1.3504  95.33 69.10    4
+ 5 0.8514 0.6040  0.9556 1.405e-01  0.9950     1.0220  93.80 50.26    4
+ 5 0.8536 0.6156  0.9550 1.546e-01  0.9946     0.9665  93.13 46.88    4
+       Q_p
+ 1.485e-14
+ 1.485e-14
+ 1.514e-08
+ 1.139e-07
+ 1.044e-11
+ 2.810e-12
+ 6.497e-17
+ 3.880e-13
+ 3.516e-14
+ 3.191e-10
+ 1.617e-09
+
+All 32 combinations of one reported result per cohort: pooled AUROC 0.7746-0.8536; lower CI limit 0.4726-0.6325; lower prediction limit 0.0454-0.2845; I2 89.5-96.3%
+Forest plot prediction interval (t, k - 2 df): 0.0743-0.9971
+
+== (2) Table 3: AUROC by stratum and reference standard ==
+ stratum                                           reference studies cohorts
+    NRSR                           Adult observational scale       2       2
+    NRSR                              Expert/observer rating       2       2
+    NRSR                           Painful procedure (event)       1       1
+      T1                   PSPI / FACS (facial-action proxy)       1       1
+      T2                           Adult observational scale       1       1
+      T3                  Noxious stimulus under anaesthesia       7       7
+      T3 Movement after a noxious stimulus under anaesthesia       1       1
+      T4                           Painful procedure (event)       6       6
+      T4             Neonatal/paediatric observational scale       5       5
+      T5                                         Self-report      16      16
+      T5                              Expert/observer rating       3       3
+      T5                           Adult observational scale       2       2
+      T5             Neonatal/paediatric observational scale       1       1
+      T5                             NRS, respondent unclear       1       1
+      T5                           Painful procedure (event)       1       1
+      T5                   PSPI / FACS (facial-action proxy)       1       1
+      T5                                Record-derived label       1       1
+      T5                                Reference unresolved       1       1
+       U                           Adult observational scale       1       1
+ median    min       max
+ 0.8200 0.7870 0.8530000
+ 0.8900 0.7900 0.9900000
+ 0.9175 0.9175 0.9175000
+ 0.8300 0.8300 0.8300000
+ 0.7280 0.7280 0.7280000
+ 0.9300 0.5200 0.9744000
+ 0.8400 0.8400 0.8400000
+ 0.9000 0.7400 0.9850000
+ 0.9000 0.6830 0.9861789
+ 0.8095 0.6200 0.9990000
+ 0.9209 0.8843 0.9400000
+ 0.9440 0.9100 0.9780000
+ 0.9940 0.9940 0.9940000
+ 0.7360 0.7360 0.7360000
+ 0.7600 0.7600 0.7600000
+ 0.8600 0.8600 0.8600000
+ 0.7560 0.7560 0.7560000
+ 0.7230 0.7230 0.7230000
+ 0.7920 0.7920 0.7920000
+Cells: 19  in the published table: 19  identical: 19 
+
+For comparison, all 59 results (a cohort may contribute at more than one threshold within a cell):
+ stratum                                           reference studies cohorts
+    NRSR                           Adult observational scale       2       2
+    NRSR                              Expert/observer rating       2       2
+    NRSR                           Painful procedure (event)       1       1
+      T1                   PSPI / FACS (facial-action proxy)       1       1
+      T2                           Adult observational scale       1       1
+      T3                  Noxious stimulus under anaesthesia       7       7
+      T3 Movement after a noxious stimulus under anaesthesia       1       1
+      T4             Neonatal/paediatric observational scale       6       5
+      T4                           Painful procedure (event)       6       6
+      T5                                         Self-report      17      16
+      T5                              Expert/observer rating       3       3
+      T5                           Adult observational scale       2       2
+      T5                   PSPI / FACS (facial-action proxy)       2       1
+      T5                                Reference unresolved       2       1
+      T5             Neonatal/paediatric observational scale       1       1
+      T5                             NRS, respondent unclear       1       1
+      T5                           Painful procedure (event)       1       1
+      T5                                Record-derived label       1       1
+       U                           Adult observational scale       1       1
+ median    min       max
+ 0.8200 0.7870 0.8530000
+ 0.8900 0.7900 0.9900000
+ 0.9175 0.9175 0.9175000
+ 0.8300 0.8300 0.8300000
+ 0.7280 0.7280 0.7280000
+ 0.9300 0.5200 0.9744000
+ 0.8400 0.8400 0.8400000
+ 0.9005 0.6830 0.9861789
+ 0.9000 0.7400 0.9850000
+ 0.8205 0.6200 0.9990000
+ 0.9209 0.8843 0.9400000
+ 0.9440 0.9100 0.9780000
+ 0.8060 0.7520 0.8600000
+ 0.8460 0.7230 0.9690000
+ 0.9940 0.9940 0.9940000
+ 0.7360 0.7360 0.7360000
+ 0.7600 0.7600 0.7600000
+ 0.7560 0.7560 0.7560000
+ 0.7920 0.7920 0.7920000
+
+== (3) CLAIM 2024 completeness (n = 175 ) ==
+median 65.9%; IQR 58.5-75.0% (quantile type 6); range 35.0-89.2%
+
+Session info:
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Tokyo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] metafor_5.2-1       numDeriv_2016.8-1.1 metadat_1.6-0      
+[4] Matrix_1.7-5       
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1 tools_4.6.1    mathjaxr_2.0-0 nlme_3.1-169   grid_4.6.1    
+[6] digest_0.6.39  lattice_0.22-9

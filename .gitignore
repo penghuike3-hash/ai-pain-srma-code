@@ -1,0 +1,12 @@
+# outputs written when the scripts are run from code/ (the reference outputs are in code/expected_output/)
+/code/python_output/
+/code/R_results.txt
+/code/R_T3_synthesis_results.csv
+/code/R_forest_T3_synthesis.pdf
+/code/R_table3_auroc_by_stratum_reference.csv
+/code/.Rhistory
+__pycache__/
+
+# Workbooks downloaded from Zenodo for local reproduction.
+/data/Supplementary_Data_1_analysis_dataset.xlsx
+/data/Supplementary_Data_2_extraction_basis.xlsx

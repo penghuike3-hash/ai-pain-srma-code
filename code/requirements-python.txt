@@ -1,0 +1,6 @@
+# Versions with which reproduce_from_dataset.py was tested (Python 3.13.18, Linux)
+pandas==3.0.5
+openpyxl==3.1.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2

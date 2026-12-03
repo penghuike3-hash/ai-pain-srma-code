@@ -1,0 +1,15 @@
+group_id,record_id,study_label,device,index_value,stimulus_contrast,auroc_reported,ci_low_reported,ci_high_reported,yi_logit,vi_logit,used_in_synthesis
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,post-stimulus value,tetanic stimulation after sufentanil (tetanic 2) v non-noxious period,0.52,0.43,0.61,0.08004270767353656,0.0346013874699671,TRUE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,post-stimulus value,tetanic stimulation before sufentanil (tetanic 1) v non-noxious period,0.54,0.45,0.62,0.1603426500751795,0.03100398708151508,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,post-stimulus value,tracheal intubation v non-noxious period,0.65,0.57,0.73,0.6190392084062236,0.033063162014973,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,post-stimulus value,skin incision v non-noxious period,0.67,0.58,0.75,0.708185057924486,0.03917300830692336,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,change from the pre-stimulus value,tetanic stimulation after sufentanil (tetanic 2) v non-noxious period,0.43,0.34,0.51,-0.2818511521409879,0.03219026175762383,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,change from the pre-stimulus value,tetanic stimulation before sufentanil (tetanic 1) v non-noxious period,0.47,0.38,0.56,-0.1201443118420633,0.03474835611554211,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,change from the pre-stimulus value,tracheal intubation v non-noxious period,0.67,0.59,0.75,0.708185057924486,0.03512377131443763,FALSE
+R15-000973-001,V151-REC-000973,Kong 2025,qNOX,change from the pre-stimulus value,skin incision v non-noxious period,0.66,0.58,0.75,0.6632942174102643,0.03917300830692336,FALSE
+R15-002785-001,V151-REC-002785,Edry 2016,NOL,post-stimulus value,tracheal intubation and first incision or trocar insertion v non-noxious period,0.93,0.89,0.97,2.586689344097943,0.12490148598437,TRUE
+R15-002785-001,V151-REC-002785,Edry 2016,NOL,change from the pre-stimulus value,tracheal intubation and first incision or trocar insertion v non-noxious period,0.89,0.85,0.94,2.090741096933769,0.06730224978717236,FALSE
+R15-002868-001,V151-REC-002868,Martini 2015,NOL,change from the pre-stimulus value,tracheal intubation or skin incision v non-noxious events,0.95,0.91,0.99,2.944438979166439,0.3387497880036985,TRUE
+R15-002868-001,V151-REC-002868,Martini 2015,NOL,post-stimulus value,tracheal intubation or skin incision v non-noxious events,0.82,0.75,0.89,1.516347489368088,0.06405896940037864,FALSE
+R15-002428-001,V151-REC-002428,Renaud-Roy 2019,NOL,post-stimulus value,tetanic stimulation v non-noxious period,0.9,0.84,0.95,2.19722457733622,0.1076634270397282,TRUE
+R15-000697-001,V151-REC-000697,Dziodzio 2025,NOL,post-stimulus value (median of the window),after v before skin incision,0.68,0.61,0.75,0.7537718023763803,0.02760616485788325,TRUE
