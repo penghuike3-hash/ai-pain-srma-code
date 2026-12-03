@@ -1,0 +1,20 @@
+stratum,reference,studies,cohorts,median,min,max
+NRSR,Adult observational scale,2,2,0.82,0.787,0.853
+NRSR,Expert/observer rating,2,2,0.89,0.79,0.99
+NRSR,Painful procedure (event),1,1,0.9175,0.9175,0.9175
+T1,PSPI / FACS (facial-action proxy),1,1,0.83,0.83,0.83
+T2,Adult observational scale,1,1,0.728,0.728,0.728
+T3,Movement after a noxious stimulus under anaesthesia,1,1,0.84,0.84,0.84
+T3,Noxious stimulus under anaesthesia,7,7,0.93,0.52,0.9744
+T4,Neonatal/paediatric observational scale,5,5,0.9,0.683,0.9862
+T4,Painful procedure (event),6,6,0.9,0.74,0.985
+T5,Adult observational scale,2,2,0.944,0.91,0.978
+T5,Expert/observer rating,3,3,0.9209,0.8843,0.94
+T5,"NRS, respondent unclear",1,1,0.736,0.736,0.736
+T5,Neonatal/paediatric observational scale,1,1,0.994,0.994,0.994
+T5,PSPI / FACS (facial-action proxy),1,1,0.86,0.86,0.86
+T5,Painful procedure (event),1,1,0.76,0.76,0.76
+T5,Record-derived label,1,1,0.756,0.756,0.756
+T5,Reference unresolved,1,1,0.723,0.723,0.723
+T5,Self-report,16,16,0.8095,0.62,0.999
+U,Adult observational scale,1,1,0.792,0.792,0.792
