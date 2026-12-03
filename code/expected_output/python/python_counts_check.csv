@@ -1,0 +1,195 @@
+﻿reported_in,value,expected,reproduced,match
+Results,included studies,430,430,True
+Results,studies in T5 (studies with separately reported sources counted in each stratum),266,266,True
+Results,"studies in T5, %",61.9,61.9,True
+Results,studies in T4 (studies with separately reported sources counted in each stratum),112,112,True
+Results,"studies in T4, %",26.0,26.0,True
+Results,studies in T3 (studies with separately reported sources counted in each stratum),20,20,True
+Results,"studies in T3, %",4.7,4.7,True
+Results,studies in T1 (studies with separately reported sources counted in each stratum),6,6,True
+Results,"studies in T1, %",1.4,1.4,True
+Results,studies in T2 (studies with separately reported sources counted in each stratum),5,5,True
+Results,"studies in T2, %",1.2,1.2,True
+Results,studies in MIX (studies with separately reported sources counted in each stratum),8,8,True
+Results,"studies in MIX, %",1.9,1.9,True
+Results,studies in NRSR (studies with separately reported sources counted in each stratum),24,24,True
+Results,"studies in NRSR, %",5.6,5.6,True
+Results,studies in U (studies with separately reported sources counted in each stratum),1,1,True
+Results,"studies in U, %",0.2,0.2,True
+Results,studies with separately reported sources in more than one stratum,11,11,True
+Table 1,publication types (journal / conference / thesis / preprint or other),248/132/44/6,248/132/44/6,True
+Results,studies using UNBC-McMaster,179,179,True
+Results,"studies using UNBC-McMaster, %",41.6,41.6,True
+Results,studies using UNBC-McMaster = studies with a test or training cohort drawn from it (Study_characteristics),179,179,True
+Results,"result groups extracted (rows / distinct results, duplicate records excluded)",819/813,819/813,True
+Results,distinct results from the UNBC-McMaster cohort (largest overlap cluster),339,339,True
+Results,primary analysis input: results / studies / independent cohorts,216/179/113,216/179/113,True
+Results,studies with an external test,44,44,True
+Results,"studies with an external test, %",10.2,10.2,True
+Results,external: existing product family,18,18,True
+Results,product family: NOL / qNOX / PainChek or ePAT,12/3/3,12/3/3,True
+Results,product-family studies among externally tested studies in T3,9 of 10,9 of 10,True
+Results,product-family studies among externally tested studies in T1,3 of 4,3 of 4,True
+Results,external: other studies,26,26,True
+Results,"external: other studies, %",6.0,6.0,True
+Results,other external tests: different dataset or source / another centre / new prospective or temporal cohort,17/4/5,17/4/5,True
+Fig. 3a,"externally tested studies by stratum (T1, T2, T3, T4, T5, MIX, NRSR, U)",4/3/10/12/16/2/3/0,4/3/10/12/16/2/3/0,True
+Results,studies outside T5 (full inventory),175,175,True
+Results,outside T5: patient-level separation confirmed (L1 absent),88,88,True
+Results,"outside T5: patient-level separation confirmed, %",50.3,50.3,True
+Results,outside T5: at least one leakage mechanism (L1-L4) present,67,67,True
+Results,... %,38.3,38.3,True
+Results,outside T5: at least one other vulnerability (O1-O7) present,170,170,True
+Results,... %,97.1,97.1,True
+Results,outside T5: all four leakage mechanisms confirmed absent / none present but at least one not stated,3/105,3/105,True
+Results,T5: patient overlap present (L1),45,45,True
+Results,... %,17.6,17.6,True
+Results,T5: separation confirmed (L1 absent),104,104,True
+Results,... %,40.8,40.8,True
+Supplementary Results 7,T5 L1 not stated / varies by test context or qualified,95/11,95/11,True
+Supplementary Results 7,T5: O1 or O5 present,227,227,True
+Fig. 4a,L1-L4 present,11/16/51/0,11/16/51/0,True
+Fig. 4a,O1-O7 present,68/50/157/115/131/32/132,68/50/157/115/131/32/132,True
+Results,QUADAS-2 overall: high / unclear / low,136/39/0,136/39/0,True
+Results,"QUADAS-2 overall high, %",77.7,77.7,True
+Supplementary Results 7,"QUADAS-2 risk of bias, high/unclear by domain (Patient selection, Index test, Reference standard, Flow and timing; the text gives only the unclear count for the reference standard)",86/88; 69/102; 6/160; 73/74,86/88; 69/102; 6/160; 73/74,True
+Suppl. Table S9,domains at low risk: patient selection / reference standard,1/9,1/9,True
+Supplementary Results 1,studies with no result group (no extractable performance result),4,4,True
+Supplementary Results 1,eligible result groups / studies,407/281,407/281,True
+Supplementary Results 1,one per study per analysis group: results / studies,363/280,363/280,True
+Supplementary Results 1,"studies displaced by an overlapping cohort (by stratum of the displaced results: T5, T4, NRSR)","101 (77, 23, 1)","101 (77, 23, 1)",True
+Supplementary Results 1,displaced studies in the UNBC-McMaster cluster,74,74,True
+Supplementary Results 1,selected results,216,216,True
+Supplementary Results 1,primary results: scalar results / 2 x 2 tables,209/7,209/7,True
+Supplementary Results 1,analysis groups,147,147,True
+Supplementary Results 1,analysis groups: median and range / described only (metric type) / evidence map only (source-specific contrast) / evidence map only / meta-analysis,15/54/1/76/1,15/54/1/76/1,True
+Results,results with an admissible reported variance,19,19,True
+Supplementary Results 1,admissible variance: AUROC / Pearson / MAE,16/2/1,16/2/1,True
+Results,results added by approximated variances,6,6,True
+Results,AUROC comparisons with >= 5 independent cohorts; those with >= 5 admissible variances; maximum among the others (with approximated variances),3; 1; 2,3; 1; 2,True
+Supplementary Results 1,"selection: authors' final model, n (%)",142 (65.7),142 (65.7),True
+Supplementary Results 1,"selection under rule 28D (including selections made at screening or extraction), n (%); as tie-break",72 (33.3); 2,72 (33.3); 2,True
+Supplementary Results 1,per-cohort selection: results set aside within studies from another cohort / studies / of which from cohorts with no other result in the group,13/8/11,13/8/11,True
+Supplementary Results 1,"per-cohort selection: T5 Pearson correlation with self-report, median (range); cohorts",0.61 (0.27-0.88); 10,0.61 (0.27-0.88); 10,True
+Supplementary Results 1,"per-cohort selection: T5 MAE against NRS 0-10, median (range); cohorts",1.8 (0.3-4.8); 6,1.8 (0.3-4.8); 6,True
+Results,"T1 correlations of PainChek or ePAT with an observational scale (Abbey Pain Scale; PAINAD in one study), range; studies",0.53-0.91; 4,0.53-0.91; 4,True
+Results,T1 research model against the PSPI (severe dementia): AUROC; Pearson r; test patients,0.83; 0.48; 48,0.83; 0.48; 48,True
+Results,T1 sensitivity; specificity (R15-000948-002),9/26; 32/34,9/26; 32/34,True
+Results,T1 sensitivity; specificity (R15-002593-003),295/307; 85/93,295/307; 85/93,True
+Results,T1 sensitivity and specificity (60 patients),0.35; 0.94,0.35; 0.94,True
+Results,T1 sensitivity and specificity (400 assessments),0.96; 0.91,0.96; 0.91,True
+Results,T3 AUROC vs standardised noxious stimulation: median (range); cohorts,0.93 (0.52-0.97); 7,0.93 (0.52-0.97); 7,True
+Results,T3 cell: externally tested / NOL or qNOX,7/7,7/7,True
+Results,T4 AUROC vs painful procedure,0.90 (0.74-0.98); 6,0.90 (0.74-0.98); 6,True
+Results,T4 AUROC vs neonatal or paediatric scale,0.90 (0.68-0.99); 5,0.90 (0.68-0.99); 5,True
+Results,T4 AUROC results externally tested,1,1,True
+Results,T4 accuracy vs observational scales,0.93 (0.72-1.00); 8,0.93 (0.72-1.00); 8,True
+Results,T1 AUROC vs PSPI / FACS (facial-action proxy): values; cohorts,0.830; 1,0.830; 1,True
+Results,T2 AUROC vs Adult observational scale: values; cohorts,0.728; 1,0.728; 1,True
+Results,NRSR AUROC vs Adult observational scale: values; cohorts,"0.787, 0.853; 2","0.787, 0.853; 2",True
+Results,U AUROC vs Adult observational scale: values; cohorts,0.792; 1,0.792; 1,True
+Results,NRSR AUROC vs Expert/observer rating: values; cohorts,"0.790, 0.990; 2","0.790, 0.990; 2",True
+Results,T3 AUROC vs Movement after a noxious stimulus under anaesthesia: values; cohorts,0.840; 1,0.840; 1,True
+Results,T5 AUROC vs self-report,0.81 (0.62-1.00); 16,0.81 (0.62-1.00); 16,True
+Results,"T5 AUROC vs self-report, externally tested",2,2,True
+Results,T5 Pearson correlation with self-report,0.69 (0.32-0.88); 8,0.69 (0.32-0.88); 8,True
+Results,"T5 MAE, VAS 0-10 / NRS 0-10 (4 cohorts each)",2.3/1.9,2.3/1.9,True
+Results,T5 vs PSPI: studies reporting a correlation; independent cohorts; r,48; 1; 0.62,48; 1; 0.62,True
+Results,T5 vs PSPI: single independent AUROC (Table 3),0.86,0.86,True
+Table 3,T5 AUROC vs expert rating,0.92 (0.88-0.94); 3,0.92 (0.88-0.94); 3,True
+Table 3,cells with >= 3 independent cohorts; results displayed / all cells,5; 54,5; 54,True
+Results,Table 3 results selected by rule 28D: in cells with a median; in all displayed,11; 13,11; 13,True
+Results,excluding them leaves each median unchanged or higher,True,True,True
+Supplementary Results 3,T3 median without rule-28D results,0.93,0.93,True
+Supplementary Results 1,per-cohort selection: Table 3 cells gaining results (median (range); cohorts),T5 OBS_ADULT: 0.91 (0.91-0.98); 3,T5 OBS_ADULT: 0.91 (0.91-0.98); 3,True
+Results,CLAIM 2024 completeness: median (IQR); range,65.9 (58.5-75.0); 35.0-89.2,65.9 (58.5-75.0); 35.0-89.2,True
+Supplementary Results 8,studies whose CLAIM completeness (yes / applicable items) differs from Studies.claim_completeness,0,0,True
+Supplementary Results 8,"least reported CLAIM items, % (de-identification; intended sample size; partition demographics; annotator variability; funding; external testing)",12.6; 15.4; 23.4; 24.5; 25.1; 26.1,12.6; 15.4; 23.4; 24.5; 25.1; 26.1,True
+Results,"least reported CLAIM items, rounded %",13; 15; 23; 25,13; 15; 23; 25,True
+Supplementary Results 8,reported (outside T5): sex; age; registration or protocol; calibration; explanation output,87; 122; 18; 5; 51,87; 122; 18; 5; 51,True
+Supplementary Results 8,fully appraised studies with validation level 4,32,32,True
+Supplementary Results 7,reference-standard inter-rater reliability (outside T5): reported / not applicable (reference a stimulus or an event),41/22,41/22,True
+Results,GRADE bodies (active): defined / rated for the clinical question / very low / low / not rated,78/76/60/16/2,78/76/60/16/2,True
+Suppl. Table S4,source-specific contrast: very low / low / moderate / not rated / not rated separately,54/20/2/1/1,54/20/2/1/1,True
+Results,rated bodies resting on a single independent cohort,66,66,True
+Supplementary Results 4,bodies by stratum: T1/T2/T3/T4/T5/MIX/NRSR/U,5/3/6/23/32/0/8/1,5/3/6/23/32/0/8/1,True
+Supplementary Results 4,primary results in the diagnostic-accuracy GRADE scope / outside it by design,93/123,93/123,True
+Supplementary Results 1,2 x 2 tables selected as primary results / with patient-independent counts,7/1,7/1,True
+Supplementary Results 4,largest number of independent cohorts in a body,7,7,True
+Table 1,"Studies, n (% of 430) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",6 (1.4) | 5 (1.2) | 20 (4.7) | 112 (26.0) | 8 (1.9) | 24 (5.6) | 266 (61.9) | 430 (100.0),6 (1.4) | 5 (1.2) | 20 (4.7) | 112 (26.0) | 8 (1.9) | 24 (5.6) | 266 (61.9) | 430 (100.0),True
+Table 1,"Contributing a result in this stratum to the analysis input, n (%) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",5 (83.3) | 4 (80.0) | 16 (80.0) | 50 (44.6) | 1 (12.5) | 12 (50.0) | 93 (35.0) | 179 (41.6),5 (83.3) | 4 (80.0) | 16 (80.0) | 50 (44.6) | 1 (12.5) | 12 (50.0) | 93 (35.0) | 179 (41.6),True
+Table 1,"Publication year, median (range) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",2021 (2017–2025) | 2026 (2024–2026) | 2022 (2015–2026) | 2024 (2015–2026) | 2024 (2023–2026) | 2024 (2016–2026) | 2022 (2015–2026) | 2023 (2015–2026),2021 (2017–2025) | 2026 (2024–2026) | 2022 (2015–2026) | 2024 (2015–2026) | 2024 (2023–2026) | 2024 (2016–2026) | 2022 (2015–2026) | 2023 (2015–2026),True
+Table 1,Journal article (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),6 (100.0) | 5 (100.0) | 19 (95.0) | 60 (53.6) | 6 (75.0) | 16 (66.7) | 145 (54.5) | 248 (57.7),6 (100.0) | 5 (100.0) | 19 (95.0) | 60 (53.6) | 6 (75.0) | 16 (66.7) | 145 (54.5) | 248 (57.7),True
+Table 1,Conference paper (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 0 (0.0) | 1 (5.0) | 30 (26.8) | 1 (12.5) | 4 (16.7) | 96 (36.1) | 132 (30.7),0 (0.0) | 0 (0.0) | 1 (5.0) | 30 (26.8) | 1 (12.5) | 4 (16.7) | 96 (36.1) | 132 (30.7),True
+Table 1,Thesis (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 0 (0.0) | 0 (0.0) | 21 (18.8) | 1 (12.5) | 4 (16.7) | 20 (7.5) | 44 (10.2),0 (0.0) | 0 (0.0) | 0 (0.0) | 21 (18.8) | 1 (12.5) | 4 (16.7) | 20 (7.5) | 44 (10.2),True
+Table 1,"Preprint, book chapter or other (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",0 (0.0) | 0 (0.0) | 0 (0.0) | 1 (0.9) | 0 (0.0) | 0 (0.0) | 5 (1.9) | 6 (1.4),0 (0.0) | 0 (0.0) | 0 (0.0) | 1 (0.9) | 0 (0.0) | 0 (0.0) | 5 (1.9) | 6 (1.4),True
+Table 1,Facial input (any) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),6 (100.0) | 1 (20.0) | 0 (0.0) | 71 (63.4) | 4 (50.0) | 11 (45.8) | 163 (61.3) | 248 (57.7),6 (100.0) | 1 (20.0) | 0 (0.0) | 71 (63.4) | 4 (50.0) | 11 (45.8) | 163 (61.3) | 248 (57.7),True
+Table 1,Physiological signals (any) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 4 (80.0) | 19 (95.0) | 24 (21.4) | 3 (37.5) | 6 (25.0) | 59 (22.2) | 110 (25.6),0 (0.0) | 4 (80.0) | 19 (95.0) | 24 (21.4) | 3 (37.5) | 6 (25.0) | 59 (22.2) | 110 (25.6),True
+Table 1,Audio or cry (any) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 0 (0.0) | 0 (0.0) | 24 (21.4) | 0 (0.0) | 1 (4.2) | 6 (2.3) | 31 (7.2),0 (0.0) | 0 (0.0) | 0 (0.0) | 24 (21.4) | 0 (0.0) | 1 (4.2) | 6 (2.3) | 31 (7.2),True
+Table 1,Used a public dataset (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),1 (16.7) | 0 (0.0) | 2 (10.0) | 54 (48.2) | 0 (0.0) | 8 (33.3) | 185 (69.5) | 240 (55.8),1 (16.7) | 0 (0.0) | 2 (10.0) | 54 (48.2) | 0 (0.0) | 8 (33.3) | 185 (69.5) | 240 (55.8),True
+Table 1,UNBC-McMaster Shoulder Pain Expression Archive (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),1 (16.7) | 0 (0.0) | 0 (0.0) | 2 (1.8) | 0 (0.0) | 5 (20.8) | 179 (67.3) | 179 (41.6),1 (16.7) | 0 (0.0) | 0 (0.0) | 2 (1.8) | 0 (0.0) | 5 (20.8) | 179 (67.3) | 179 (41.6),True
+Table 1,"Test patients in the largest test set, median (IQR) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",40 (28–54) | 102 (39–107) | 68 (14–101) | 36 (22–64) | 120 (51–624) | 61 (15–104) | 25 (24–27) | 25 (24–51),40 (28–54) | 102 (39–107) | 68 (14–101) | 36 (22–64) | 120 (51–624) | 61 (15–104) | 25 (24–27) | 25 (24–51),True
+Table 1,"Number of test patients reported, n (%) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",5 (83.3) | 3 (60.0) | 16 (80.0) | 58 (51.8) | 4 (50.0) | 11 (45.8) | 181 (68.0) | 270 (62.8),5 (83.3) | 3 (60.0) | 16 (80.0) | 58 (51.8) | 4 (50.0) | 11 (45.8) | 181 (68.0) | 270 (62.8),True
+Table 1,Level 1: no patient-level separation or not stated (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),1 (16.7) | 1 (20.0) | 2 (10.0) | 56 (50.0) | 4 (50.0) | 12 (50.0) | 109 (41.0) | 183 (42.6),1 (16.7) | 1 (20.0) | 2 (10.0) | 56 (50.0) | 4 (50.0) | 12 (50.0) | 109 (41.0) | 183 (42.6),True
+Table 1,Level 2: patient-grouped cross-validation or hold-out (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),1 (16.7) | 0 (0.0) | 3 (15.0) | 32 (28.6) | 1 (12.5) | 6 (25.0) | 114 (42.9) | 153 (35.6),1 (16.7) | 0 (0.0) | 3 (15.0) | 32 (28.6) | 1 (12.5) | 6 (25.0) | 114 (42.9) | 153 (35.6),True
+Table 1,"Level 3: independent test set, same site (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",0 (0.0) | 0 (0.0) | 3 (15.0) | 12 (10.7) | 1 (12.5) | 3 (12.5) | 26 (9.8) | 45 (10.5),0 (0.0) | 0 (0.0) | 3 (15.0) | 12 (10.7) | 1 (12.5) | 3 (12.5) | 26 (9.8) | 45 (10.5),True
+Table 1,Level 4: external test (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),4 (66.7) | 3 (60.0) | 10 (50.0) | 12 (10.7) | 2 (25.0) | 3 (12.5) | 16 (6.0) | 44 (10.2),4 (66.7) | 3 (60.0) | 10 (50.0) | 12 (10.7) | 2 (25.0) | 3 (12.5) | 16 (6.0) | 44 (10.2),True
+Table 1,Level not determinable (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 1 (20.0) | 2 (10.0) | 0 (0.0) | 0 (0.0) | 0 (0.0) | 1 (0.4) | 5 (1.2),0 (0.0) | 1 (20.0) | 2 (10.0) | 0 (0.0) | 0 (0.0) | 0 (0.0) | 1 (0.4) | 5 (1.2),True
+Table 1,of which evaluations of an existing product family (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),3 | 3 | 9 | 0 | 1 | 0 | 4 | 18,3 | 3 | 9 | 0 | 1 | 0 | 4 | 18,True
+Table 1,QUADAS-2 overall risk of bias high (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),6 (100.0) | 5 (100.0) | 19 (95.0) | 81 (72.3) | 6 (75.0) | 19 (79.2) | — | 136 (77.7),6 (100.0) | 5 (100.0) | 19 (95.0) | 81 (72.3) | 6 (75.0) | 19 (79.2) | — | 136 (77.7),True
+Table 1,unclear (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 0 (0.0) | 1 (5.0) | 31 (27.7) | 2 (25.0) | 5 (20.8) | — | 39 (22.3),0 (0.0) | 0 (0.0) | 1 (5.0) | 31 (27.7) | 2 (25.0) | 5 (20.8) | — | 39 (22.3),True
+Table 1,"CLAIM 2024 completeness, median % (IQR) (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All)",72.0 (67.2–82.8) | 75.0 (68.6–84.8) | 77.0 (69.4–80.7) | 62.3 (57.1–69.8) | 76.7 (70.2–86.2) | 66.7 (59.8–73.2) | — | 65.9 (58.5–75.0),72.0 (67.2–82.8) | 75.0 (68.6–84.8) | 77.0 (69.4–80.7) | 62.3 (57.1–69.8) | 76.7 (70.2–86.2) | 66.7 (59.8–73.2) | — | 65.9 (58.5–75.0),True
+Table 1,Reference-standard inter-rater reliability reported (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),2 (33.3) | 2 (40.0) | 2 (10.0) | 32 (28.6) | 2 (25.0) | 2 (8.3) | — | 41 (23.4),2 (33.3) | 2 (40.0) | 2 (10.0) | 32 (28.6) | 2 (25.0) | 2 (8.3) | — | 41 (23.4),True
+Table 1,Race or ethnicity reported (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),4 (66.7) | 1 (20.0) | 0 (0.0) | 28 (25.0) | 2 (25.0) | 3 (12.5) | — | 37 (21.1),4 (66.7) | 1 (20.0) | 0 (0.0) | 28 (25.0) | 2 (25.0) | 3 (12.5) | — | 37 (21.1),True
+Table 1,Skin tone reported (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),0 (0.0) | 0 (0.0) | 0 (0.0) | 3 (2.7) | 0 (0.0) | 1 (4.2) | — | 4 (2.3),0 (0.0) | 0 (0.0) | 0 (0.0) | 3 (2.7) | 0 (0.0) | 1 (4.2) | — | 4 (2.3),True
+Table 1,Performance by demographic subgroup reported (T1 | T2 | T3 | T4 | MIX | NRSR | T5 | All),1 (16.7) | 0 (0.0) | 2 (10.0) | 13 (11.6) | 2 (25.0) | 3 (12.5) | — | 22 (12.6),1 (16.7) | 0 (0.0) | 2 (10.0) | 13 (11.6) | 2 (25.0) | 3 (12.5) | — | 22 (12.6),True
+Results / Table 4,same-patient comparisons; by stratum T2/T3/T4/T5/MIX,25; 3/10/3/8/1,25; 3/10/3/8/1,True
+Results / Table 4,point estimate favours AI / comparator / equal,18/6/1,18/6/1,True
+Results / Table 4,"comparator class: vital sign or nociception index / hypnotic depth / drug / nurses, experts or observers / own VAS",9/6/1/8/1,9/6/1/8/1,True
+Discussion / Table 4,"direction (AI/comparator/equal) by class: vital sign; nociception index; hypnotic depth; drug; nurses, experts or observers; own rating",3/1/0; 4/0/1; 4/2/0; 1/0/0; 6/2/0; 0/1/0,3/1/0; 4/0/1; 4/2/0; 1/0/0; 6/2/0; 0/1/0,True
+Table 2,T3 direction by class: vital sign; nociception index; hypnotic depth; drug,2/1/0; 2/0/1; 3/0/0; 1/0/0,2/1/0; 2/0/1; 3/0/0; 1/0/0,True
+Results / Table 4,paired test reported; P < 0.001 favouring AI,6; 5,6; 5,True
+Discussion,paired tests favouring AI by comparator class (vital sign; hypnotic depth; nurses or observers),2; 2; 1,2; 2; 1,True
+Table 4,differences recomputed from the two values (max absolute discrepancy < 0.0005),True,True,True
+Supplementary Table S16,T1|PEARSON|OBS_ADULT,median and range | 4 | 4 | 0.85 | 0.75–0.89 | 0.53–0.91 | 0.85 | 0.75–0.89 | 0.53–0.91 | 1 | 1/0/0/3 | 1,median and range | 4 | 4 | 0.85 | 0.75–0.89 | 0.53–0.91 | 0.85 | 0.75–0.89 | 0.53–0.91 | 1 | 1/0/0/3 | 1,True
+Supplementary Table S16,T3|AUROC|NOCI|PAIN_NOPAIN,meta-analysis | 7 | 7 | 0.93 | 0.79–0.94 | 0.52–0.97 | 0.93 | 0.79–0.94 | 0.52–0.97 | 5 | 0/0/0/7 | 4,meta-analysis | 7 | 7 | 0.93 | 0.79–0.94 | 0.52–0.97 | 0.93 | 0.79–0.94 | 0.52–0.97 | 5 | 0/0/0/7 | 4,True
+Supplementary Table S16,T4|AUROC|EVENT|PAIN_NOPAIN,median and range | 13 | 6 | 0.90 | 0.84–0.95 | 0.74–0.98 | 0.90 | 0.85–0.94 | 0.74–0.98 | 2 | 1/2/2/1 | 0,median and range | 13 | 6 | 0.90 | 0.84–0.95 | 0.74–0.98 | 0.90 | 0.85–0.94 | 0.74–0.98 | 2 | 1/2/2/1 | 0,True
+Supplementary Table S16,T4|AUROC|OBS_NEO|MOD_PLUS,median and range | 4 | 2 | 0.94 | 0.92–0.96 | 0.90–0.99 | 0.92 | 0.89–0.95 | 0.87–0.99 | 0 | 1/1/0/0 | 1,median and range | 4 | 2 | 0.94 | 0.92–0.96 | 0.90–0.99 | 0.92 | 0.89–0.95 | 0.87–0.99 | 0 | 1/1/0/0 | 1,True
+Supplementary Table S16,T4|AUROC|OBS_NEO|PAIN_NOPAIN,median and range | 6 | 3 | 0.85 | 0.77–0.91 | 0.68–0.98 | 0.88 | 0.77–0.92 | 0.68–0.98 | 0 | 1/0/2/0 | 0,median and range | 6 | 3 | 0.85 | 0.77–0.91 | 0.68–0.98 | 0.88 | 0.77–0.92 | 0.68–0.98 | 0 | 1/0/2/0 | 0,True
+Supplementary Table S16,T5|AUROC|PSPI|PAIN_NOPAIN,median and range | 9 | 1 | 0.75 | 0.75–0.75 | 0.75–0.75 | 0.94 | 0.93–0.97 | 0.75–1.00 | 0 | 0/1/0/0 | 0,median and range | 9 | 1 | 0.75 | 0.75–0.75 | 0.75–0.75 | 0.94 | 0.93–0.97 | 0.75–1.00 | 0 | 0/1/0/0 | 0,True
+Supplementary Table S16,T5|AUROC|SELF|PAIN_NOPAIN,median and range | 7 | 6 | 0.78 | 0.72–0.83 | 0.72–0.93 | 0.76 | 0.73–0.83 | 0.72–0.93 | 2 | 1/3/1/1 | 1,median and range | 7 | 6 | 0.78 | 0.72–0.83 | 0.72–0.93 | 0.76 | 0.73–0.83 | 0.72–0.93 | 2 | 1/3/1/1 | 1,True
+Supplementary Table S16,T5|ICC|SELF|UNREPORTED_FORM,median and range | 6 | 5 | 0.41 | 0.33–0.50 | 0.21–0.94 | 0.46 | 0.35–0.62 | 0.21–0.94 | 0 | 3/1/0/1 | 1,median and range | 6 | 5 | 0.41 | 0.33–0.50 | 0.21–0.94 | 0.46 | 0.35–0.62 | 0.21–0.94 | 0 | 3/1/0/1 | 1,True
+Supplementary Table S16,T5|MAE|PSPI|PSPI0_16,median and range | 16 | 1 | 0.94 | 0.94–0.94 | 0.94–0.94 | 0.40 | 0.36–0.47 | 0.16–0.94 | 0 | 0/0/1/0 | 0,median and range | 16 | 1 | 0.94 | 0.94–0.94 | 0.94–0.94 | 0.40 | 0.36–0.47 | 0.16–0.94 | 0 | 0/0/1/0 | 0,True
+Supplementary Table S16,T5|MAE|SELF|NRS0_10,median and range | 4 | 4 | 1.87 | 1.08–2.99 | 0.30–4.75 | 1.87 | 1.08–2.99 | 0.30–4.75 | 1 | 0/0/2/2 | 1,median and range | 4 | 4 | 1.87 | 1.08–2.99 | 0.30–4.75 | 1.87 | 1.08–2.99 | 0.30–4.75 | 1 | 0/0/2/2 | 1,True
+Supplementary Table S16,T5|MAE|SELF|VAS0_10,median and range | 13 | 4 | 2.31 | 2.04–3.21 | 1.48–5.68 | 2.18 | 1.62–2.37 | 1.41–5.68 | 0 | 1/2/0/1 | 1,median and range | 13 | 4 | 2.31 | 2.04–3.21 | 1.48–5.68 | 2.18 | 1.62–2.37 | 1.41–5.68 | 0 | 1/2/0/1 | 1,True
+Supplementary Table S16,T5|MSE|PSPI|PSPI0_16,median and range | 12 | 1 | 0.34 | 0.34–0.34 | 0.34–0.34 | 1.23 | 0.65–1.33 | 0.32–2.86 | 0 | 0/1/0/0 | 0,median and range | 12 | 1 | 0.34 | 0.34–0.34 | 0.34–0.34 | 1.23 | 0.65–1.33 | 0.32–2.86 | 0 | 0/1/0/0 | 0,True
+Supplementary Table S16,T5|PEARSON|PSPI,median and range | 48 | 1 | 0.62 | 0.62–0.62 | 0.62–0.62 | 0.70 | 0.64–0.82 | 0.40–0.97 | 0 | 0/0/1/0 | 0,median and range | 48 | 1 | 0.62 | 0.62–0.62 | 0.62–0.62 | 0.70 | 0.64–0.82 | 0.40–0.97 | 0 | 0/0/1/0 | 0,True
+Supplementary Table S16,T5|PEARSON|SELF,median and range | 8 | 8 | 0.69 | 0.52–0.77 | 0.32–0.88 | 0.69 | 0.52–0.77 | 0.32–0.88 | 1 | 4/3/0/1 | 2,median and range | 8 | 8 | 0.69 | 0.52–0.77 | 0.32–0.88 | 0.69 | 0.52–0.77 | 0.32–0.88 | 1 | 4/3/0/1 | 2,True
+Supplementary Table S16,T5|RMSE|PSPI|PSPI0_16,median and range | 5 | 1 | 0.92 | 0.92–0.92 | 0.92–0.92 | 0.99 | 0.94–1.04 | 0.92–1.23 | 0 | 0/0/1/0 | 0,median and range | 5 | 1 | 0.92 | 0.92–0.92 | 0.92–0.92 | 0.99 | 0.94–1.04 | 0.92–1.23 | 0 | 0/0/1/0 | 0,True
+Supplementary Table S16,T5|SPEARMAN|SELF,median and range | 3 | 3 | 0.65 | 0.49–0.67 | 0.33–0.69 | 0.65 | 0.49–0.67 | 0.33–0.69 | 0 | 0/1/0/2 | 2,median and range | 3 | 3 | 0.65 | 0.49–0.67 | 0.33–0.69 | 0.65 | 0.49–0.67 | 0.33–0.69 | 0 | 0/1/0/2 | 2,True
+Supplementary Table S16,"T5 against self-report, pain versus no pain: median (range); cohorts",0.78 (0.72–0.93); 6,0.78 (0.72–0.93); 6,True
+Methods,selected results whose study and analysis group had one eligible recorded result / more than one,200/16,200/16,True
+Methods / Supplementary Table S15,domain judgements reproduced by the signalling-question rule,700/700,700/700,True
+Results,"reference-standard domain unclear; of these, reliability or masking of the reference standard not stated",160; 160,160; 160,True
+Supplementary Table S15,applicability concern high/low/unclear/not coded (D1; D2; D3),31/33/96/15; 15/85/62/13; 15/46/101/13,31/33/96/15; 15/85/62/13; 15/46/101/13,True
+Results,low-certainty bodies: in T5; resting on a single independent cohort,9; 15,9; 15,True
+Results / Supplementary Results 3 / Table S14,T3 meta-analysis: k,5,5,True
+Results / Supplementary Results 3 / Table S14,T3 pooled AUROC (95% CI),0.84 (0.53-0.96),0.84 (0.53-0.96),True
+Results / Supplementary Results 3 / Table S14,"T3 prediction interval, t(k - 2)",0.07-1.00,0.07-1.00,True
+Results / Supplementary Results 3 / Table S14,T3 tau2 (logit); I2,1.41; 95,1.41; 95,True
+Results / Supplementary Results 3 / Table S14,sensitivity set (d): rule-28D member removed,0.89 (0.62-0.97); k = 4,0.89 (0.62-0.97); k = 4,True
+Results / Supplementary Results 3 / Table S14,sensitivity set (d'): rule-28D member replaced by the comparable result not selected,0.83 (0.47-0.96); prediction interval 0.05-1.00,0.83 (0.47-0.96); prediction interval 0.05-1.00,True
+Results / Supplementary Results 3 / Table S14,sensitivity set (f): cluster-naive intervals removed,0.73 (0.16-0.97); k = 3,0.73 (0.16-0.97); k = 3,True
+Results / Supplementary Results 3 / Table S14,sensitivity set (f) = the results over repeated events within patients removed,True,True,True
+Results / Supplementary Results 3 / Table S14,sensitivity set (i2): fewer than 30 independent test patients removed,0.82 (0.34-0.98); k = 4,0.82 (0.34-0.98); k = 4,True
+Results / Supplementary Results 3 / Table S14,T3_synthesis_candidates: 14 results; the five used are the results of the synthesis,True,True,True
+Results / Supplementary Results 3 / Table S14,"Bergeron 2022 second test set: same cohort as Renaud-Roy 2019, admissible variance; Norbeck 2025 in the pool, not eligible",True,True,True
+Results / Supplementary Results 3 / Table S14,per-cohort selection: Bergeron 2022 (second test set) in place of Renaud-Roy 2019,0.85 (0.52-0.96); PI 0.06-1.00; k = 5,0.85 (0.52-0.96); PI 0.06-1.00; k = 5,True
+Results / Supplementary Results 3 / Table S14,Norbeck 2025 added (table value),0.85 (0.64-0.95); PI 0.17-0.99; k = 6,0.85 (0.64-0.95); PI 0.17-0.99; k = 6,True
+Results / Supplementary Results 3 / Table S14,post-stimulus value for every cohort (Martini 2015: post-stimulus value instead of the change),0.80 (0.53-0.94); PI 0.11-0.99; k = 5,0.80 (0.53-0.94); PI 0.11-0.99; k = 5,True
+Results / Supplementary Results 3 / Table S14,"qNOX cohort, post-stimulus value for tetanic stimulation before sufentanil in the place of the one used",0.84 (0.54-0.96); k = 5,0.84 (0.54-0.96); k = 5,True
+Results / Supplementary Results 3 / Table S14,"qNOX cohort, post-stimulus value for tracheal intubation in the place of the one used",0.85 (0.60-0.96); k = 5,0.85 (0.60-0.96); k = 5,True
+Results / Supplementary Results 3 / Table S14,"qNOX cohort, post-stimulus value for skin incision in the place of the one used",0.85 (0.62-0.96); k = 5,0.85 (0.62-0.96); k = 5,True
+Results / Supplementary Results 3 / Table S14,all combinations of one reported result per cohort: number; range of the pooled AUROC,32; 0.77-0.85,32; 0.77-0.85,True
+Results / Supplementary Results 3 / Table S14,all combinations of one reported result per cohort: range of the lower prediction limit,0.05-0.28,0.05-0.28,True
+Results / Supplementary Results 3 / Table S14,analysis-group definition: cohort with per-patient AUROC added (either estimand),0.82 (0.58-0.94); k = 6,0.82 (0.58-0.94); k = 6,True
