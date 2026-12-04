@@ -56,7 +56,7 @@ R = 'Results'
 # --- studies and strata
 cnt = collections.Counter(t for c in S.stratum for t in str(c).split('+'))
 chk(R, 'included studies', '430', N)
-for t, n, p in [('T5', '266', '61.9'), ('T4', '112', '26.0'), ('T3', '20', '4.7'), ('T1', '6', '1.4'), ('T2', '5', '1.2'), ('MIX', '8', '1.9'), ('NRSR', '24', '5.6'), ('U', '1', '0.2')]:
+for t, n, p in [('T5', '266', '61.9'), ('T4', '112', '26.0'), ('T3', '20', '4.7'), ('T1', '5', '1.2'), ('T2', '5', '1.2'), ('MIX', '9', '2.1'), ('NRSR', '24', '5.6'), ('U', '1', '0.2')]:
     chk(R, f'studies in {t} (studies with separately reported sources counted in each stratum)', n, int(cnt.get(t, 0))); chk(R, f'studies in {t}, %', p, pct(cnt.get(t, 0), N), '{:.1f}')
 chk(R, 'studies with separately reported sources in more than one stratum', '11', int(S.stratum.astype(str).str.contains('+', regex=False).sum()))
 chk('Table 1', 'publication types (journal / conference / thesis / preprint or other)', '248/132/44/6',
@@ -84,12 +84,12 @@ chk(R, 'external: existing product family', '18', len(prod))
 pf = prod.models.map(family_of).value_counts()
 chk(R, 'product family: NOL / qNOX / PainChek or ePAT', '12/3/3', f"{pf.get('NOL', 0)}/{pf.get('qNOX', 0)}/{pf.get('PainChek/ePAT', 0)}")
 chk(R, 'product-family studies among externally tested studies in T3', '9 of 10', f"{prod.task.map(lambda c: IN(c, 'T3')).sum()} of {fam.task.map(lambda c: IN(c, 'T3')).sum()}")
-chk(R, 'product-family studies among externally tested studies in T1', '3 of 4', f"{prod.task.map(lambda c: IN(c, 'T1')).sum()} of {fam.task.map(lambda c: IN(c, 'T1')).sum()}")
+chk(R, 'product-family studies among externally tested studies in T1', '3 of 3', f"{prod.task.map(lambda c: IN(c, 'T1')).sum()} of {fam.task.map(lambda c: IN(c, 'T1')).sum()}")
 chk(R, 'external: other studies', '26', len(other)); chk(R, 'external: other studies, %', '6.0', pct(len(other), N), '{:.1f}')
 dd = other.defs.value_counts()
 chk(R, 'other external tests: different dataset or source / another centre / new prospective or temporal cohort', '17/4/5',
     f"{dd.get('CROSS_DATASET', 0)}/{dd.get('OTHER_CENTRE_SAME_SOURCE', 0)}/{dd.get('PROSPECTIVE_DEPLOYMENT', 0)}")
-chk('Fig. 3a', 'externally tested studies by stratum (T1, T2, T3, T4, T5, MIX, NRSR, U)', '4/3/10/12/16/2/3/0',
+chk('Fig. 3a', 'externally tested studies by stratum (T1, T2, T3, T4, T5, MIX, NRSR, U)', '3/3/10/12/16/3/3/0',
     '/'.join(str(int(fam.task.map(lambda c: IN(c, t)).sum())) for t in ['T1', 'T2', 'T3', 'T4', 'T5', 'MIX', 'NRSR', 'U']))
 
 # A judgement recorded as one category with its reason in parentheses is counted in that category; judgements that differ between test
@@ -301,8 +301,9 @@ ROWS1 += [('Test patients in the largest test set, median (IQR)', lambda c: med_
 for lv, lab in [(1, 'Level 1: no patient-level separation or not stated'), (2, 'Level 2: patient-grouped cross-validation or hold-out'), (3, 'Level 3: independent test set, same site'),
                 (4, 'Level 4: external test'), (0, 'Level not determinable')]:
     ROWS1.append((lab, lambda c, lv=lv: pc(int((F(c).highest_validation_level == lv).sum()), len(F(c)))))
-ROWS1 += [('of which evaluations of an existing product family', lambda c: str(int(F(c).product_family_evaluation.sum()))),
-          ('QUADAS-2 overall risk of bias high', outT5(lambda f: pc(int((f.quadas_overall == 'high').sum()), len(f)))),
+    if lv == 4:
+        ROWS1.append(('of which evaluations of an existing product family', lambda c: str(int(F(c).product_family_evaluation.sum()))))
+ROWS1 += [('QUADAS-2 overall risk of bias high', outT5(lambda f: pc(int((f.quadas_overall == 'high').sum()), len(f)))),
           ('unclear', outT5(lambda f: pc(int((f.quadas_overall == 'unclear').sum()), len(f)))),
           ('CLAIM 2024 completeness, median % (IQR)', outT5(lambda f: med_iqr(list(100 * f.claim_completeness.dropna().astype(float)), dec=1)))]
 for lab in ['Reference-standard inter-rater reliability', 'Race or ethnicity', 'Skin tone', 'Performance by demographic subgroup']:
