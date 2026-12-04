@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+- One study (Sabater-Gárriz 2024, adults with cerebral palsy; S-R4) is recoded from stratum T1 to mixed populations: 24 of its 53 participants were judged able to self-report and asked to rate their pain, and its test set was not reported by self-report ability. Its only result, which was not in the analysis input, is coded U. The study counts by stratum (T1, 5; mixed populations, 9), Table 1 and Fig. 3a change; no analysed value, analysis group or GRADE rating changes (Correction_log, 373 rows).
+- README sheet of Supplementary Data 1: the coding rule for U is stated for results and for studies separately. README.md: Table 4 has 25 comparisons.
+
 ## 2.0
 - Search updated to 19 October 2026 in 11 databases; 430 included studies (publication families) in 456 reports. Of the 188 studies of version 1, 151 remain main reports, 5 are companion reports, 31 were excluded under the operational definitions and 1, published in 2012, was excluded by publication date.
 - Studies and results are classified by clinical task (strata T1–T5; mixed populations; self-report ability not reported) and by reference standard; no estimate is pooled across strata.
